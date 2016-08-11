@@ -2,8 +2,5 @@
 
 &copy; Pittard Consulting of Decatur 2016 
 
-Welcome to the repository associated with the Intro R Bootcamp offered by Pittard 
-Consulting of Decatur LLC. This represents all the lectures, code, and labs provided 
-as part of this course. We ask that you do not redistribute this information although 
-as a student of this course you can download, edit, and use this material in your work 
-and learning in perpetuity. I think you will find that R is a great language to accomplish your analytics work and build compelling graphics. At the same time it makes you more marketable. The course is organized over a period of three days from 9 a.m. - 5 p.m. each day with a break for lunch at midday. 
+Welcome to the repository associated with the Intro R Bootcamp offered by Pittard  Consulting of Decatur LLC. This represents all the lectures, code, and labs provided as part of this course. We ask that you do not redistribute this information although as a student of this course you can download, edit, and use this material in your work 
+and learning in perpetuity. I think you will find that R is a great language to "wrangle" data, accomplish interesting analyses, and build compelling graphics. Some students just want to get better at managing their data and be able to answer questions with the added ability to generate some visualizations. Others want to create machine learning models to predict future outcomes. The great thing about R is that it has over 6,000 packages covering a wide variety of analysis methods and research domains. So there is something for everyone including Genomic Researcher, Financial Analysts, Meteorologists and Social Scientists who might be interested in analyzing Twitter data or Instagram Photos. With the advent of APIs (Application Programming Interfaces) being included in all major social media services R users can wrote code to "plug in" to, for example, Spotify to determine the hottest tracks. Or you could GeoCode locations visited by a delivery driver to determine if he is taking the most optimal route ? In this Boot Camp we equip you with a strong foundational knowledge of R concepts. 
