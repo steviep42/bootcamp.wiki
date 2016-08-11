@@ -1,0 +1,2 @@
+The class is being held at [ATG Learning](http://atglearning.com/global/) located at 5600 Roswell Rd.
+Prado Suite 009 Atlanta, GA 30342. This is a state of the art, professional learning facility located near many interesting restaurants so lunch options will be abundant. 
