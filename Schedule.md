@@ -10,6 +10,7 @@ The following represents an approximate schedule both in time and content. I can
   * vectors
   * lists
   * factors
+  * matrices
 * Data Frames - The premier Data Structure
 * Aggregation and Summary
 
