@@ -4,6 +4,10 @@ The following represents an approximate schedule both in time and content. I can
 * Comparisons to other languages
 * Getting Help 
 * OS Considerations
+* Using R as a calculator
+  * Expressions
+  * symbols
+  * operators
 * Using RStudio
   * Folder Navigation
   * Understanding Panes
