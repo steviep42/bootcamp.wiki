@@ -12,5 +12,9 @@ The following represents an approximate schedule both in time and content. I can
   * factors
   * matrices
 * Data Frames - The premier Data Structure
+* Control Statements 
+* Functions
+* Graphics
+* Reproducible Research
 * Aggregation and Summary
 
