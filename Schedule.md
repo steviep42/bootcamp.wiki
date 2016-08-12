@@ -5,6 +5,7 @@ The following represents an approximate schedule both in time and content. I can
 * Fundamental Data Structures
   * vectors
   * lists
+  * factors
 * Importing Data
 * Aggregation and Summary
 + dplyr
