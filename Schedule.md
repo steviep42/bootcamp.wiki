@@ -4,6 +4,10 @@ The following represents an approximate schedule both in time and content. I can
 * Comparisons to other languages
 * Getting Help 
 * OS Considerations
+* Using RStudio
+  * Folder Navigation
+  * Understanding Panes
+  * Installing Packages
 * Importing Data
 * The R Environment
 * Fundamental Data Structures
