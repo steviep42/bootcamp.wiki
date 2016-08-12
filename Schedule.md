@@ -11,7 +11,10 @@ The following represents an approximate schedule both in time and content. I can
   * lists
   * factors
   * matrices
+    * apply command
 * Data Frames - The premier Data Structure
+  * subsetting
+  * sorting
 * Control Statements 
 * Functions
 * Graphics
